@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+data/
+*.pyc
+.DS_Store
+python_server.log
+config.bat
+node_modules
